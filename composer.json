@@ -1,0 +1,7 @@
+{
+    "require": {
+        "guzzlehttp/guzzle": "^7.9",
+        "endroid/qr-code": "^5.1",
+        "tecnickcom/tcpdf": "^6.9"
+    }
+}

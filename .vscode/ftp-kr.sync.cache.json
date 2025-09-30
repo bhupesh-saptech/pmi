@@ -1,0 +1,33 @@
+{
+  "ftp://Agilab@192.168.202.11:21": {
+    "apache24": {
+      "htdocs": {
+        "pmi": {
+          "assets": {
+            "dist": {
+              "css": {
+                "select2.css": {
+                  "type": "-",
+                  "size": 18931,
+                  "lmtime": 1747239709173.4487,
+                  "modified": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "pmi": {
+      "pconf": {
+        "disp_pconf.php": {
+          "type": "-",
+          "size": 22711,
+          "lmtime": 1758102860786.9985,
+          "modified": false
+        }
+      }
+    }
+  },
+  "$version": 1
+}

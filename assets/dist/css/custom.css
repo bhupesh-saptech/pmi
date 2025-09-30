@@ -1,0 +1,42 @@
+.floating-label.floating>label {
+    bottom: 34px;
+    left: 8px;
+    position: relative;
+    /* background-color: white;  */
+    color: white;
+    padding: 0px 5px 0px 0px;
+    font-size: 0.9em;
+    transition: 0.1s;
+    transform-origin: bottom left;
+	margin-bottom: -0.8em;
+    /* opacity: 0.8; */
+    font-weight:bold;
+}
+
+input.form-control.floating:not(:placeholder-shown)~label{
+    transform: translate(-8px,-73%) scale(1);
+}
+
+.floating-label.floating>input{
+    margin-bottom:-0.5em;
+    margin-top: .5rem !important;
+}
+label{
+    margin-bottom:0;
+}
+ body {
+    font-size: 1rem; /* 1rem = 16px if html is 16px */
+}
+.select2-container .select2-selection--single {
+    height: 45px !important;
+    width: 100% !important; /* Forces it not to auto-resize */
+    padding: 8px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #fff;
+    font-size: 1rem;
+}
+table {
+    table-layout: fixed;
+    width: 100%;
+}

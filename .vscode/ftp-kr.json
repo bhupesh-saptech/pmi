@@ -1,0 +1,16 @@
+{
+    "host": "192.168.202.11",
+    "username": "Agilab",
+    "password": "AgilabPlus@123",
+    "remotePath": "pmi",
+    "protocol": "ftp",
+    "port": 21,
+    "fileNameEncoding": "utf8",
+    "autoUpload": false,
+    "autoDelete": false,
+    "autoDownload": false,
+    "ignore": [
+        ".git",
+        "/.vscode"
+    ]
+}
